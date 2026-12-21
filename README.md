@@ -15,9 +15,17 @@ More information on RudderStack can be found [here](https://github.com/rudderlab
 
 ## Integrating Bugsnag with RudderStack's iOS SDK
 
-1. Add [Bugnsag](https://www.bugsnag.com/) as a destination in the [Dashboard](https://app.rudderstack.com/) and define `apiKey`.
+1. Add [Bugsnag](https://www.bugsnag.com/) as a destination in the [Dashboard](https://app.rudderstack.com/) and define `apiKey`.
 
-3. Rudder-Bugsnag is available through [CocoaPods](https://cocoapods.org). To install it, simply add the following line to your Podfile:
+2. Rudder-Bugsnag is available through [Swift Package Manager](https://www.swift.org/documentation/package-manager/). In Xcode, go to **File > Add Package Dependencies**, enter `https://github.com/rudderlabs/rudder-integration-bugsnag-ios` and add the `Rudder-Bugsnag` product. Or add it to your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/rudderlabs/rudder-integration-bugsnag-ios", from: "1.1.0")
+```
+
+> **Note:** CocoaPods trunk is read-only, so Rudder-Bugsnag is no longer published to CocoaPods. The versions already published there keep working. New features, fixes and maintenance releases ship only through Swift Package Manager. Use SPM, or move to it, to get the latest updates.
+
+Existing CocoaPods users can keep using:
 
 ```ruby
 pod 'Rudder-Bugsnag'
