@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(name: "Bugsnag", url: "https://github.com/bugsnag/bugsnag-cocoa", .upToNextMajor(from: "6.26.0")),
-        .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", from: "1.12.0"),
+        .package(name: "Rudder", url: "https://github.com/rudderlabs/rudder-sdk-ios", .upToNextMajor(from: "1.12.0")),
     ],
 
     targets: [
